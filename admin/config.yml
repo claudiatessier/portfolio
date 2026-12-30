@@ -1,0 +1,173 @@
+# Back end du portfolio (Sveltia CMS) : https://claudiatessier.fr/admin/ (avant le nom de domaine : claudiatessier.github.io/portfolio/admin/)
+# Chaque enregistrement crée un commit sur GitHub, et le site se remet à jour tout seul (une à deux minutes).
+
+backend:
+  name: github
+  repo: claudiatessier/portfolio   # ton compte GitHub / ton dépôt
+  branch: main
+  # Connexion : « Se connecter avec un jeton » (clé GitHub limitée à ce dépôt, voir LISEZ-MOI.md, étape 5).
+  # Sur Netlify, le bouton « Se connecter avec GitHub » marche aussi une fois son fournisseur OAuth installé.
+
+site_url: https://claudiatessier.fr   # l'adresse du site (lien « Voir le site » du back end)
+
+media_folder: uploads          # où sont rangés les fichiers envoyés (images, PDF, MP3, modèles 3D)
+public_folder: /uploads        # leur adresse sur le site
+
+# Les photos envoyées sont converties en WebP et réduites à 2400 px au plus : le site reste léger.
+media_libraries:
+  default:
+    config:
+      transformations:
+        raster_image:
+          format: webp
+          quality: 85
+          width: 2400
+          height: 2400
+
+collections:
+  - name: rubriques
+    label: Rubriques
+    label_singular: rubrique
+    description: Les 5 rubriques du portfolio. Une rubrique contient des dossiers, un dossier contient des projets.
+    files:
+      # champs d'une rubrique (Print, Web, 3D, Illustration, Vidéo) : dossiers → projets → contenu de la fiche,
+      # repris tels quels pour les quatre autres rubriques (*rubrique)
+      - name: print
+        label: Print
+        file: content/print.json
+        fields: &rubrique
+          - { name: titre, label: Titre de la rubrique, widget: string }
+          - { name: icone, label: Icône (PNG détouré), widget: image }
+          - { name: description, label: Texte de présentation, widget: text }
+          - name: dossiers
+            label: Dossiers
+            label_singular: dossier
+            widget: list
+            collapsed: true
+            summary: "{{fields.titre}}"
+            fields:
+              - { name: titre, label: Nom du dossier, widget: string }
+              - { name: description, label: Texte de présentation du dossier, widget: text, required: false }
+              - name: projets
+                label: Projets
+                label_singular: projet
+                widget: list
+                collapsed: true
+                summary: "{{fields.titre}} · {{fields.annee}}"
+                fields:
+                  - { name: titre, label: Titre du projet, widget: string }
+                  - { name: texte, label: Texte du projet, widget: text, required: false }
+                  - { name: client, label: Client, widget: string, required: false }
+                  - { name: annee, label: Année, widget: string, required: false }
+                  - { name: couverture, label: Image de couverture (vignette du projet), widget: image }
+                  - name: contenu
+                    label: Images et médias de la fiche (dans l'ordre d'affichage)
+                    label_singular: bloc
+                    widget: list
+                    collapsed: true
+                    types:
+                      - name: image
+                        label: Image pleine largeur (idéal pour un paysage)
+                        widget: object
+                        fields:
+                          - { name: image, label: Image, widget: image }
+                          - { name: legende, label: Légende, widget: string, required: false }
+                      - name: duo
+                        label: Deux images côte à côte (idéal pour des portraits)
+                        widget: object
+                        fields:
+                          - { name: gauche, label: Image de gauche, widget: image }
+                          - { name: droite, label: Image de droite, widget: image }
+                          - { name: legende, label: Légende, widget: string, required: false }
+                      - name: modele3d
+                        label: Modèle 3D à faire tourner et zoomer
+                        widget: object
+                        fields:
+                          - { name: fichier, label: Fichier 3D (.glb), widget: file, hint: "Exporte ton modèle en .glb (Blender : Fichier › Exporter › glTF 2.0, format binaire)." }
+                          - { name: legende, label: Légende, widget: string, required: false }
+                      - name: video
+                        label: Vidéo
+                        widget: object
+                        fields:
+                          - { name: fichier, label: Fichier vidéo (MP4), widget: file, required: false }
+                          - { name: lien, label: "…ou lien YouTube / Vimeo", widget: string, required: false }
+                          - { name: legende, label: Légende, widget: string, required: false }
+                      - name: integration
+                        label: Intégration (Sketchfab, Figma, Behance…)
+                        widget: object
+                        fields:
+                          - { name: url, label: "Adresse d'intégration (https://…)", widget: string, hint: "L'adresse « embed » que donne le site (bouton Intégrer / Embed)." }
+                          - { name: format, label: "Format (ex. 16:9, 4:3, 1:1)", widget: string, required: false, default: "16:9" }
+                          - { name: legende, label: Légende, widget: string, required: false }
+      - { name: web, label: Web, file: content/web.json, fields: *rubrique }
+      - { name: 3d, label: 3D, file: content/3d.json, fields: *rubrique }
+      - { name: illustration, label: Illustration, file: content/illustration.json, fields: *rubrique }
+      - { name: video, label: Vidéo, file: content/video.json, fields: *rubrique }
+
+  - name: reglages
+    label: Réglages
+    description: La page About, le lien Contact, le CV et la musique.
+    files:
+      - name: about
+        label: Page About
+        file: content/about.json
+        fields:
+          - { name: titre, label: Titre, widget: text, hint: "Chaque retour à la ligne commence une nouvelle ligne du titre." }
+          - { name: texte, label: Texte, widget: text }
+          - { name: illustration, label: Illustration (format portrait), widget: image, hint: "Les animations (yeux, sourire, chat qui ronronne) sont faites pour l'illustration actuelle : une nouvelle image s'affichera, mais sans animation." }
+          - { name: telephone, label: Numéro, widget: string, required: false }
+          - { name: mail, label: Mail, widget: string, required: false }
+          - { name: lieu, label: Location, widget: string, required: false }
+          - name: outils
+            label: Logiciels
+            label_singular: logiciel
+            widget: list
+            collapsed: true
+            summary: "{{fields.nom}}"
+            hint: "Claude et ChatGPT sont des tuiles provisoires : remplace leur image par l'icône officielle de chaque marque."
+            fields:
+              - { name: nom, label: Nom du logiciel, widget: string }
+              - { name: icone, label: Icône (carrée), widget: image }
+          - name: competences
+            label: Compétences
+            label_singular: compétence
+            widget: list
+            required: false
+            hint: "Une étiquette par compétence, dans l'ordre d'affichage."
+          - name: liens
+            label: Liens
+            label_singular: lien
+            widget: list
+            required: false
+            collapsed: true
+            summary: "{{fields.nom}}"
+            hint: "Behance, LinkedIn et Linktr.ee ont des icônes provisoires : remplace-les par les icônes officielles (fichier SVG ou PNG carré)."
+            fields:
+              - { name: nom, label: Nom, widget: string }
+              - { name: url, label: Adresse (https://…), widget: string }
+              - { name: icone, label: Icône (carrée), widget: image, required: false }
+          - { name: langues, label: Langues, widget: string, required: false, hint: "Par exemple : Français (maternelle) · Espagnol (C2) · Anglais (B1)" }
+          - name: interets
+            label: Centres d'intérêt
+            label_singular: centre d'intérêt
+            widget: list
+            required: false
+            hint: "Une étiquette par centre d'intérêt. Sur un écran d'ordinateur peu haut, cette partie se masque si la carte manque de place."
+      - name: site
+        label: Contact et musique
+        file: content/site.json
+        fields:
+          - { name: contact, label: "Lien du bouton Contact et du nénuphar", widget: string, default: "https://linktr.ee/claudiatessier" }
+          - { name: musique, label: "Musique du site (MP3), jouée quand le son est activé", widget: file, required: false }
+          - { name: volume, label: "Volume de la musique (0 à 100)", widget: number, value_type: int, min: 0, max: 100, default: 50 }
+      - name: cv
+        label: Page CV
+        file: content/cv.json
+        fields:
+          - { name: titre, label: Titre, widget: string, default: CV }
+          - { name: intro, label: "Sous le titre (nom, métier…)", widget: text, required: false }
+          - { name: fichier, label: "Le CV en PDF (bouton « Télécharger le CV »)", widget: file, required: false, hint: "Remplace-le ici quand tu mets ton CV à jour : le bouton de la page CV donne toujours ce fichier." }
+          - { name: lieu, label: Location, widget: string, required: false }
+          - { name: telephone, label: Numéro, widget: string, required: false }
+          - { name: mail, label: Mail, widget: string, required: false }
+          - { name: contenu, label: Texte du CV, widget: markdown, required: false, hint: "Utilise « Titre 2 » pour les grandes parties (Profil, Expériences…), « Titre 3 » pour un poste ou un projet, une ligne en italique pour les dates, et des listes à puces." }

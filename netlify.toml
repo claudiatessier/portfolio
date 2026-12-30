@@ -1,0 +1,14 @@
+# Site statique : pas de compilation, Netlify publie le dossier tel quel.
+[build]
+  publish = "."
+
+# Les contenus modifiés dans le back end doivent apparaître tout de suite
+[[headers]]
+  for = "/content/*"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"

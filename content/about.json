@@ -1,0 +1,91 @@
+{
+ "titre": "Hi !\nI’m Claudia",
+ "texte": "Graphiste de métier, touche-à-tout par nature et curieuse de beaucoup trop de choses !\nJ’aime créer, bidouiller, tester, apprendre et surtout passer d’une idée à un projet concret.\n\nGraphisme, illustration, 3D, design d’espace… j’aime explorer différents univers et ne pas trop me mettre dans une case.\nEn dehors de ça ? Toujours partante pour échanger, partager des idées et découvrir de nouvelles choses.\nBref, bienvenue dans mon petit univers ! ✨🎨",
+ "illustration": "/uploads/about-claudia-hd.webp",
+ "telephone": "+33 7 86 78 98 28",
+ "mail": "claudiatessier.pro@gmail.com",
+ "lieu": "Paris",
+ "outils": [
+  {
+   "nom": "Photoshop",
+   "icone": "/uploads/outil-photoshop.webp"
+  },
+  {
+   "nom": "Illustrator",
+   "icone": "/uploads/outil-illustrator.webp"
+  },
+  {
+   "nom": "After Effects",
+   "icone": "/uploads/outil-after-effects.webp"
+  },
+  {
+   "nom": "Blender",
+   "icone": "/uploads/outil-blender.webp"
+  },
+  {
+   "nom": "InDesign",
+   "icone": "/uploads/outil-indesign.webp"
+  },
+  {
+   "nom": "Lightroom",
+   "icone": "/uploads/outil-lightroom.webp"
+  },
+  {
+   "nom": "Premiere Pro",
+   "icone": "/uploads/outil-premiere.webp"
+  },
+  {
+   "nom": "SketchUp",
+   "icone": "/uploads/outil-sketchup.webp"
+  },
+  {
+   "nom": "Claude",
+   "icone": "/uploads/outil-claude.svg"
+  },
+  {
+   "nom": "ChatGPT",
+   "icone": "/uploads/outil-chatgpt.svg"
+  }
+ ],
+ "competences": [
+  "Direction artistique",
+  "Identité visuelle",
+  "Print & édition",
+  "Design d'espace",
+  "3D",
+  "UI / UX & web",
+  "Photo & motion"
+ ],
+ "liens": [
+  {
+   "nom": "Book",
+   "url": "https://online.fliphtml5.com/smuas/Portfolio-2026_compressed/#p=1",
+   "icone": "/uploads/lien-book.svg"
+  },
+  {
+   "nom": "Behance",
+   "url": "https://www.behance.net/claudiatessier",
+   "icone": "/uploads/lien-behance.svg"
+  },
+  {
+   "nom": "LinkedIn",
+   "url": "https://www.linkedin.com/in/claudia-tessier-pro/",
+   "icone": "/uploads/lien-linkedin.svg"
+  },
+  {
+   "nom": "Linktr.ee",
+   "url": "https://linktr.ee/claudiatessier",
+   "icone": "/uploads/lien-linktree.svg"
+  }
+ ],
+ "langues": "Français (maternelle) · Espagnol (C2) · Anglais (B1)",
+ "interets": [
+  "Pilates",
+  "Randonnée",
+  "Architecture intérieure",
+  "Scénographie",
+  "Photographie",
+  "Voyages",
+  "Cuisine du monde"
+ ]
+}

@@ -1,0 +1,261 @@
+{
+  "titre": "Web",
+  "icone": "/assets/img/cat/web.webp",
+  "description": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+  "dossiers": [
+    {
+      "titre": "Social media",
+      "description": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+      "projets": [
+        {
+          "titre": "Google Summit",
+          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+          "client": "Google",
+          "annee": "2026",
+          "couverture": "/uploads/exemple-paysage.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            },
+            {
+              "type": "duo",
+              "gauche": "/uploads/exemple-portrait-1.webp",
+              "droite": "/uploads/exemple-portrait-2.webp"
+            },
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            }
+          ]
+        },
+        {
+          "titre": "Projet exemple 2",
+          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+          "client": "Google",
+          "annee": "2026",
+          "couverture": "/uploads/exemple-paysage.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            },
+            {
+              "type": "duo",
+              "gauche": "/uploads/exemple-portrait-1.webp",
+              "droite": "/uploads/exemple-portrait-2.webp"
+            },
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            }
+          ]
+        },
+        {
+          "titre": "Projet exemple 3",
+          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+          "client": "Google",
+          "annee": "2026",
+          "couverture": "/uploads/exemple-paysage.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            },
+            {
+              "type": "duo",
+              "gauche": "/uploads/exemple-portrait-1.webp",
+              "droite": "/uploads/exemple-portrait-2.webp"
+            },
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Banner",
+      "description": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+      "projets": [
+        {
+          "titre": "Google Summit",
+          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+          "client": "Google",
+          "annee": "2026",
+          "couverture": "/uploads/exemple-paysage.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            },
+            {
+              "type": "duo",
+              "gauche": "/uploads/exemple-portrait-1.webp",
+              "droite": "/uploads/exemple-portrait-2.webp"
+            },
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            }
+          ]
+        },
+        {
+          "titre": "Projet exemple 2",
+          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+          "client": "Google",
+          "annee": "2026",
+          "couverture": "/uploads/exemple-paysage.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            },
+            {
+              "type": "duo",
+              "gauche": "/uploads/exemple-portrait-1.webp",
+              "droite": "/uploads/exemple-portrait-2.webp"
+            },
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            }
+          ]
+        },
+        {
+          "titre": "Projet exemple 3",
+          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+          "client": "Google",
+          "annee": "2026",
+          "couverture": "/uploads/exemple-paysage.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            },
+            {
+              "type": "duo",
+              "gauche": "/uploads/exemple-portrait-1.webp",
+              "droite": "/uploads/exemple-portrait-2.webp"
+            },
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            }
+          ]
+        },
+        {
+          "titre": "Projet exemple 4",
+          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+          "client": "Google",
+          "annee": "2026",
+          "couverture": "/uploads/exemple-paysage.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            },
+            {
+              "type": "duo",
+              "gauche": "/uploads/exemple-portrait-1.webp",
+              "droite": "/uploads/exemple-portrait-2.webp"
+            },
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            }
+          ]
+        },
+        {
+          "titre": "Projet exemple 5",
+          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+          "client": "Google",
+          "annee": "2026",
+          "couverture": "/uploads/exemple-paysage.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            },
+            {
+              "type": "duo",
+              "gauche": "/uploads/exemple-portrait-1.webp",
+              "droite": "/uploads/exemple-portrait-2.webp"
+            },
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            }
+          ]
+        },
+        {
+          "titre": "Projet exemple 6",
+          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+          "client": "Google",
+          "annee": "2026",
+          "couverture": "/uploads/exemple-paysage.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            },
+            {
+              "type": "duo",
+              "gauche": "/uploads/exemple-portrait-1.webp",
+              "droite": "/uploads/exemple-portrait-2.webp"
+            },
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            }
+          ]
+        },
+        {
+          "titre": "Projet exemple 7",
+          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+          "client": "Google",
+          "annee": "2026",
+          "couverture": "/uploads/exemple-paysage.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            },
+            {
+              "type": "duo",
+              "gauche": "/uploads/exemple-portrait-1.webp",
+              "droite": "/uploads/exemple-portrait-2.webp"
+            },
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            }
+          ]
+        },
+        {
+          "titre": "Projet exemple 8",
+          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+          "client": "Google",
+          "annee": "2026",
+          "couverture": "/uploads/exemple-paysage.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            },
+            {
+              "type": "duo",
+              "gauche": "/uploads/exemple-portrait-1.webp",
+              "droite": "/uploads/exemple-portrait-2.webp"
+            },
+            {
+              "type": "image",
+              "image": "/uploads/exemple-paysage.webp"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
