@@ -1,7 +1,7 @@
 {
   "titre": "Print",
   "icone": "/assets/img/cat/print.webp",
-  "description": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+  "description": "Une sélection de réalisations dédiées au design graphique imprimé : édition, affiches, supports de communication.",
   "dossiers": [
     {
       "titre": "Couverture",
@@ -16,16 +16,19 @@
           "contenu": [
             {
               "type": "image",
-              "image": "/uploads/exemple-paysage.webp"
+              "image": "/uploads/exemple-paysage.webp",
+              "legende": ""
             },
             {
               "type": "duo",
+              "legende": "",
               "gauche": "/uploads/exemple-portrait-1.webp",
               "droite": "/uploads/exemple-portrait-2.webp"
             },
             {
               "type": "image",
-              "image": "/uploads/exemple-paysage.webp"
+              "image": "/uploads/exemple-paysage.webp",
+              "legende": ""
             }
           ]
         },
@@ -38,16 +41,19 @@
           "contenu": [
             {
               "type": "image",
-              "image": "/uploads/exemple-paysage.webp"
+              "image": "/uploads/exemple-paysage.webp",
+              "legende": ""
             },
             {
               "type": "duo",
+              "legende": "",
               "gauche": "/uploads/exemple-portrait-1.webp",
               "droite": "/uploads/exemple-portrait-2.webp"
             },
             {
               "type": "image",
-              "image": "/uploads/exemple-paysage.webp"
+              "image": "/uploads/exemple-paysage.webp",
+              "legende": ""
             }
           ]
         },
@@ -60,16 +66,19 @@
           "contenu": [
             {
               "type": "image",
-              "image": "/uploads/exemple-paysage.webp"
+              "image": "/uploads/exemple-paysage.webp",
+              "legende": ""
             },
             {
               "type": "duo",
+              "legende": "",
               "gauche": "/uploads/exemple-portrait-1.webp",
               "droite": "/uploads/exemple-portrait-2.webp"
             },
             {
               "type": "image",
-              "image": "/uploads/exemple-paysage.webp"
+              "image": "/uploads/exemple-paysage.webp",
+              "legende": ""
             }
           ]
         }
@@ -88,16 +97,19 @@
           "contenu": [
             {
               "type": "image",
-              "image": "/uploads/exemple-paysage.webp"
+              "image": "/uploads/exemple-paysage.webp",
+              "legende": ""
             },
             {
               "type": "duo",
+              "legende": "",
               "gauche": "/uploads/exemple-portrait-1.webp",
               "droite": "/uploads/exemple-portrait-2.webp"
             },
             {
               "type": "image",
-              "image": "/uploads/exemple-paysage.webp"
+              "image": "/uploads/exemple-paysage.webp",
+              "legende": ""
             }
           ]
         }
@@ -116,16 +128,19 @@
           "contenu": [
             {
               "type": "image",
-              "image": "/uploads/exemple-paysage.webp"
+              "image": "/uploads/exemple-paysage.webp",
+              "legende": ""
             },
             {
               "type": "duo",
+              "legende": "",
               "gauche": "/uploads/exemple-portrait-1.webp",
               "droite": "/uploads/exemple-portrait-2.webp"
             },
             {
               "type": "image",
-              "image": "/uploads/exemple-paysage.webp"
+              "image": "/uploads/exemple-paysage.webp",
+              "legende": ""
             }
           ]
         }
@@ -144,16 +159,19 @@
           "contenu": [
             {
               "type": "image",
-              "image": "/uploads/exemple-paysage.webp"
+              "image": "/uploads/exemple-paysage.webp",
+              "legende": ""
             },
             {
               "type": "duo",
+              "legende": "",
               "gauche": "/uploads/exemple-portrait-1.webp",
               "droite": "/uploads/exemple-portrait-2.webp"
             },
             {
               "type": "image",
-              "image": "/uploads/exemple-paysage.webp"
+              "image": "/uploads/exemple-paysage.webp",
+              "legende": ""
             }
           ]
         }
