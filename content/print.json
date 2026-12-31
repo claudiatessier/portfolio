@@ -5,29 +5,29 @@
   "dossiers": [
     {
       "titre": "Couverture",
-      "description": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+      "description": "Une sélection de créations graphiques dédiées au design de couverture : direction artistique, composition typographique, recherche visuelle et univers graphiques.",
       "projets": [
         {
-          "titre": "Google Summit",
-          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
-          "client": "Google",
+          "titre": "Shadow of Souls",
+          "texte": "Projet de création de couverture pour Shadow of Souls – Tome 1 : Maudits, de Noelya.\nUne proposition de direction artistique visant à retranscrire l'univers sombre et fantastique du roman à travers une identité visuelle immersive, mystérieuse et captivante.",
+          "client": "Noelya",
           "annee": "2026",
-          "couverture": "/uploads/exemple-paysage.webp",
+          "couverture": "/uploads/SHADOW OF SOULS.webp",
           "contenu": [
             {
               "type": "image",
-              "image": "/uploads/exemple-paysage.webp",
+              "image": "/uploads/SHADOW OF SOULS.webp",
               "legende": ""
             },
             {
               "type": "duo",
               "legende": "",
-              "gauche": "/uploads/exemple-portrait-1.webp",
-              "droite": "/uploads/exemple-portrait-2.webp"
+              "gauche": "/uploads/MARQUE PAGE 5x15 RECTO CMJN.webp",
+              "droite": "/uploads/MARQUE PAGE 5x15 VERSO CMJN.webp"
             },
             {
               "type": "image",
-              "image": "/uploads/exemple-paysage.webp",
+              "image": "/uploads/SHADOW OF SOULS COUV.webp",
               "legende": ""
             }
           ]
