@@ -4,6 +4,42 @@
   "description": "Une sélection de réalisations dédiées au design graphique imprimé : édition, affiches, supports de communication.",
   "dossiers": [
     {
+      "titre": "Brochure & Encarts",
+      "description": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+      "projets": [
+        {
+          "titre": "BNP",
+          "texte": "Je mets à jour des brochures et des encarts sous InDesign, du PDF annoté par le client au fichier prêt à imprimer.",
+          "client": "BNP",
+          "annee": "2026",
+          "couverture": "/uploads/1.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/1.webp",
+              "legende": ""
+            },
+            {
+              "type": "image",
+              "image": "/uploads/2.webp",
+              "legende": ""
+            },
+            {
+              "type": "image",
+              "image": "/uploads/3.webp",
+              "legende": ""
+            },
+            {
+              "type": "duo",
+              "legende": "",
+              "gauche": "/uploads/bf9fd3231822715.6890b9a05ff6c.webp",
+              "droite": "/uploads/c1a843231822715.6890b9a06056e.webp"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "titre": "Couverture",
       "description": "Une sélection de créations graphiques dédiées au design de couverture : direction artistique, composition typographique, recherche visuelle et univers graphiques.",
       "projets": [
@@ -33,7 +69,7 @@
           ]
         },
         {
-          "titre": "Projet exemple 2",
+          "titre": "Sheishin Kai",
           "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
           "client": "Google",
           "annee": "2026",
@@ -85,7 +121,7 @@
       ]
     },
     {
-      "titre": "Brochure",
+      "titre": "Flyer",
       "description": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
       "projets": [
         {
@@ -117,37 +153,6 @@
     },
     {
       "titre": "Poster",
-      "description": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
-      "projets": [
-        {
-          "titre": "Google Summit",
-          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
-          "client": "Google",
-          "annee": "2026",
-          "couverture": "/uploads/exemple-paysage.webp",
-          "contenu": [
-            {
-              "type": "image",
-              "image": "/uploads/exemple-paysage.webp",
-              "legende": ""
-            },
-            {
-              "type": "duo",
-              "legende": "",
-              "gauche": "/uploads/exemple-portrait-1.webp",
-              "droite": "/uploads/exemple-portrait-2.webp"
-            },
-            {
-              "type": "image",
-              "image": "/uploads/exemple-paysage.webp",
-              "legende": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "titre": "Flyer",
       "description": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
       "projets": [
         {
