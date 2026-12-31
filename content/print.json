@@ -4,7 +4,7 @@
   "description": "Une sélection de réalisations dédiées au design graphique imprimé : édition, affiches, supports de communication.",
   "dossiers": [
     {
-      "titre": "Brochure & Encarts",
+      "titre": "Brochure",
       "description": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
       "projets": [
         {
@@ -70,31 +70,6 @@
         },
         {
           "titre": "Sheishin Kai",
-          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
-          "client": "Google",
-          "annee": "2026",
-          "couverture": "/uploads/exemple-paysage.webp",
-          "contenu": [
-            {
-              "type": "image",
-              "image": "/uploads/exemple-paysage.webp",
-              "legende": ""
-            },
-            {
-              "type": "duo",
-              "legende": "",
-              "gauche": "/uploads/exemple-portrait-1.webp",
-              "droite": "/uploads/exemple-portrait-2.webp"
-            },
-            {
-              "type": "image",
-              "image": "/uploads/exemple-paysage.webp",
-              "legende": ""
-            }
-          ]
-        },
-        {
-          "titre": "Projet exemple 3",
           "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
           "client": "Google",
           "annee": "2026",
