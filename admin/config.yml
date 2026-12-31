@@ -8,7 +8,7 @@ backend:
   # Connexion : « Se connecter avec un jeton » (clé GitHub limitée à ce dépôt, voir LISEZ-MOI.md, étape 5).
   # Sur Netlify, le bouton « Se connecter avec GitHub » marche aussi une fois son fournisseur OAuth installé.
 
-site_url: https://claudiatessier.fr   # l'adresse du site (lien « Voir le site » du back end)
+site_url: https://claudiatessier.pro   # l'adresse du site (lien « Voir le site » du back end)
 
 media_folder: uploads          # où sont rangés les fichiers envoyés (images, PDF, MP3, modèles 3D)
 public_folder: /uploads        # leur adresse sur le site
