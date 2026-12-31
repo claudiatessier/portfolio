@@ -12,8 +12,8 @@
 - `uploads/` : les images, le CV, la musique et les modèles 3D envoyés depuis le back end.
 - `admin/` : le back end (Sveltia CMS, libre et gratuit) et sa configuration `config.yml`.
 - `netlify.toml` : réglages de l'hébergement Netlify (ignoré par GitHub Pages) ; `.nojekyll` : petit fichier (son nom
-  commence par un point) qui dit à GitHub Pages de publier les fichiers tels quels. Il contient une ligne de texte
-  pour que l'envoi par le navigateur ne l'ignore pas.
+  commence par un point) qui dit à GitHub Pages de publier les fichiers tels quels. L'envoi par glisser-déposer
+  le saute : crée-le sur GitHub (voir « Mettre en ligne », étape 2).
 
 ## Tester sur ton ordinateur
 Ouvre le dossier avec un petit serveur local, par exemple l'extension « Live Server » de VS Code.
@@ -26,12 +26,15 @@ Conseillé : **GitHub Pages**. C'est gratuit, sans compteur mensuel ni badge pub
 GitHub. (Netlify marche aussi, voir plus bas, mais son offre gratuite compte maintenant chaque mise à jour.)
 
 1. **Le dépôt** : crée un compte sur github.com, puis un dépôt (« New repository ») **public** (GitHub Pages est
-   gratuit pour les dépôts publics). Nomme-le par exemple `portfolio` : avec ton adresse claudiatessier.fr (voir plus
+   gratuit pour les dépôts publics). Nomme-le par exemple `portfolio` : avec ton adresse claudiatessier.pro (voir plus
    bas), ce nom n'apparaît nulle part. En attendant le nom de domaine, le site est à
    `https://claudiatessier.github.io/portfolio/`.
 2. **Les fichiers** : décompresse le zip, puis sur la page du dépôt « Add file › Upload files ». GitHub accepte
    100 fichiers par envoi : glisse d'abord le dossier `assets`, « Commit changes », puis tout le reste (index.html,
    admin, content, uploads, netlify.toml, LISEZ-MOI.md), « Commit changes ».
+   Le glisser-déposer saute `.nojekyll` (son nom commence par un point) : crée-le à la main avec « Add file › Create new file »,
+   nom `.nojekyll`, quelques mots au choix dedans, puis « Commit changes ». Sans lui, GitHub ne publierait pas
+   les fichiers dont le nom commence par un tiret bas (par exemple une photo `_MG_2041.jpg`).
 3. **Le nom du dépôt dans le back end** : il est déjà réglé sur `claudiatessier/portfolio` dans `admin/config.yml`.
    Si un jour tu changes de compte ou de dépôt, modifie cette ligne (crayon sur GitHub, puis « Commit changes »).
 4. **Allumer le site** : dans le dépôt, Settings › Pages › « Build and deployment » : Source « Deploy from a branch »,
@@ -49,27 +52,34 @@ Chaque fois que tu enregistres dans le back end, il envoie la modification sur G
 tout seul en une à deux minutes (parfois un peu plus). Si tu ne vois pas le changement, recharge la page en
 forçant (Ctrl + F5 sur Windows, Cmd + Maj + R sur Mac).
 
-## Ton adresse claudiatessier.fr
+## Mettre à jour le site après une retouche
+Quand je retouche le site, je t'envoie un petit zip qui ne contient que les fichiers modifiés, rangés dans leurs
+dossiers. Décompresse-le, puis sur la page du dépôt « Add file › Upload files » : glisse tout son contenu
+(fichiers et dossiers), puis « Commit changes ». GitHub remplace les fichiers de même nom et ajoute les nouveaux,
+sans toucher au reste. Une à deux minutes plus tard, recharge ton site (Ctrl+F5).
+Ne renvoie jamais le dossier `content/` d'un zip complet : il écraserait ce que tu as modifié dans le back end.
+
+## Ton adresse claudiatessier.pro
 Une fois le site en ligne sur GitHub Pages (étapes ci-dessus ; le nom du dépôt n'a alors plus d'importance) :
-1. **Le nom de domaine** : s'il n'est pas encore à toi, achète `claudiatessier.fr` chez un registraire (OVHcloud,
-   Gandi, IONOS…). Pour un .fr à ton nom, on te demande ta date et ton lieu de naissance.
-2. **Le protéger** (conseillé) : photo de profil › Settings › Pages › « Add a domain », tape `claudiatessier.fr` :
+1. **Le nom de domaine** : `claudiatessier.pro`, acheté chez un registraire.
+2. **Le protéger** (conseillé) : photo de profil › Settings › Pages › « Add a domain », tape `claudiatessier.pro` :
    GitHub affiche un enregistrement TXT ; ajoute-le dans la zone DNS du domaine (étape 4), puis « Verify ».
    Personne d'autre ne pourra alors publier un site GitHub à ton adresse. Garde ce TXT.
-3. **Le relier au dépôt** : dans le dépôt, Settings › Pages › « Custom domain » : `claudiatessier.fr`, Save
+3. **Le relier au dépôt** : dans le dépôt, Settings › Pages › « Custom domain » : `claudiatessier.pro`, Save
    (GitHub ajoute un fichier `CNAME` dans le dépôt : laisse-le).
-4. **La zone DNS** (chez OVHcloud : Noms de domaine › claudiatessier.fr › Zone DNS) :
+4. **La zone DNS** (chez OVHcloud : Noms de domaine › claudiatessier.pro › Zone DNS) :
    - supprime les enregistrements A et AAAA existants de la racine (sous-domaine vide) et de `www`, et le CNAME de
      `www` s'il y en a un (ce sont ceux de la page d'attente du registraire). Ne touche pas aux MX (e-mails) ;
    - ajoute 4 enregistrements **A** pour la racine (sous-domaine vide) : `185.199.108.153`, `185.199.109.153`,
      `185.199.110.153`, `185.199.111.153` ;
    - ajoute un **CNAME** pour `www` vers `claudiatessier.github.io.` (ton adresse GitHub Pages, sans le nom du dépôt) :
-     `www.claudiatessier.fr` renverra vers `claudiatessier.fr`.
+     `www.claudiatessier.pro` renverra vers `claudiatessier.pro`.
 5. **Le cadenas** : la propagation prend de quelques minutes à 24 heures. Quand Settings › Pages indique que le
    domaine est bon, coche « Enforce HTTPS » (le certificat peut demander encore un peu de temps).
 
-Le site est alors à `https://claudiatessier.fr` et le back end à `https://claudiatessier.fr/admin/` (la même clé
-marche). L'adresse `claudiatessier.github.io/portfolio` renvoie vers claudiatessier.fr.
+Le site est alors à `https://claudiatessier.pro` et le back end à `https://claudiatessier.pro/admin/` (la même clé
+marche). L'adresse `claudiatessier.github.io/portfolio` renvoie vers claudiatessier.pro. Le lien « Voir le site » du back end
+pointe déjà vers `https://claudiatessier.pro` (réglage `site_url` dans `admin/config.yml`).
 
 **Autre possibilité : Netlify.** Depuis septembre 2025, son offre gratuite donne 300 crédits par mois et chaque
 mise en ligne en coûte 15 (chaque enregistrement dans le back end en est une), plus un peu de crédit pour les
@@ -81,13 +91,25 @@ l'étape 5, ou le bouton « Se connecter avec GitHub » après avoir créé une 
 Developer settings › OAuth Apps, adresse de retour `https://api.netlify.com/auth/done`) et collé son Client ID et
 son Client secret dans Netlify (Project configuration › Access & security › OAuth › Install provider › GitHub).
 
+## Nom, icône et aperçu du lien
+- Le nom dans l'onglet du navigateur est « Claudia Tessier ». La phrase qui l'accompagne dans Google et dans les
+  aperçus de lien est : « Portfolio – Design, marketing, vidéo, stand design et réseaux sociaux. »
+- L'icône de l'onglet est ton logo « ca » en couleur (`assets/icons/`, plus `favicon.ico` à la racine du site).
+  Sur iPhone, quand on ajoute le site à l'écran d'accueil, c'est la version sur fond clair (`apple-touch-icon.png`).
+- Quand on partage ton adresse (WhatsApp, LinkedIn, Messages…), l'aperçu montre la scène d'accueil
+  (`assets/img/partage.jpg`, 1200 × 630 px), ton nom et la phrase ci-dessus. Les réseaux gardent parfois l'ancien
+  aperçu quelques jours en mémoire.
+- Pour changer l'un d'eux, demande-moi : ils sont dans l'en-tête d'`index.html`.
+
 ## Utiliser le back end (`/admin`)
 - **Rubriques › Print, Web, 3D, Illustration ou Vidéo** : le titre, l'icône et le texte de la rubrique, puis la
   liste des **dossiers**. Chaque dossier a un nom, un texte et sa liste de **projets**. Chaque projet a un titre,
   un texte, un client, une année, une image de couverture (sa vignette dans la grille) et le **contenu de sa
   fiche**, bloc par bloc, dans l'ordre :
   - « Image pleine largeur » : idéal pour une image en paysage ;
-  - « Deux images côte à côte » : idéal pour deux portraits (elles prennent les proportions de la première) ;
+  - « Deux images côte à côte » : idéal pour deux portraits (elles prennent les proportions de la première) ; sur
+    un téléphone tenu droit, elles passent l'une sous l'autre, chacune en pleine largeur et à ses propres proportions ;
+  - l'espace entre deux blocs est le même que l'espace entre les deux images d'une paire ;
   - « Modèle 3D » : un fichier `.glb` que le visiteur fait tourner (souris ou doigt) et zoome ; il tourne tout
     seul après quelques secondes, éclairé comme en studio avec une ombre douce. Depuis SketchUp : Fichier ›
     Exporter › Modèle 3D › « GLTF Binary File (*.glb) ». Depuis Blender : Fichier › Exporter › glTF 2.0, format
@@ -139,8 +161,10 @@ son Client secret dans Netlify (Project configuration › Access & security › 
   comme une goutte ; elle se recale au demi-pixel près pour rester bien au milieu de la gélule à tous les zooms
   d'écran (125 %, 150 %…). Sans WebGL2, c'est une bille blanche. Il est sur « SOUND ON » par défaut ;
   le choix du visiteur est gardé d'une visite à l'autre. Les ondes s'animent tant que le son est activé.
-  La musique choisie dans le back end démarre au premier clic du visiteur (les navigateurs interdisent le son
-  avant), arrive en fondu, s'arrête en fondu sur « OFF » et se met en pause quand l'onglet est caché.
+  La musique choisie dans le back end démarre dès l'arrivée quand le navigateur le permet ; sinon (cas le plus
+  courant pour un nouveau visiteur : les navigateurs bloquent le son tant qu'on n'a pas touché la page), elle part
+  au tout premier clic, toucher ou touche, n'importe où sur la page, interrupteur compris. Elle arrive en fondu,
+  s'arrête en fondu sur « OFF » et se met en pause quand l'onglet est caché.
 - Sur téléphone et petite tablette (moins de 860 px de large), le menu se range derrière un bouton ☰.
 
 ## Modifier
@@ -157,8 +181,11 @@ son Client secret dans Netlify (Project configuration › Access & security › 
   de la main). Les yeux fermés du sourire sont l'image `assets/img/eyes-happy.webp`.
   La main ouverte est l'image `assets/img/hand-open.webp`. `armrest.webp` montre ton bras tel qu'il est dessiné au
   repos (son ombre sur la robe, le bout des doigts sur l'ordinateur) : il s'efface quand tu lèves le bras.
-- Cible : `target_rest.webp` est la cible telle qu'elle est autour de la flèche au repos (avec son ombre douce) ;
-  elle s'efface pendant que la flèche recule puis revient à l'impact.
+- Cible et fléchette : `kakemono-2.webp` est le kakemono avec sa cible (un petit trou au centre) et `arrow-2.webp`
+  la fléchette entière, pointe comprise. La fléchette est rangée dans une boîte coupée au ras de la face de la cible
+  (`.kakemono__dart`, dont le `clip-path` est calculé par build_html.py) : sa pointe disparaît dans le centre et
+  ressort quand elle recule. `.kakemono__shade` est l'ombre du trou sur la tige, visible quand la fléchette est
+  plantée. À l'impact, la cible et la fléchette tremblent ensemble.
 - Eau, végétation et herbe : elles bougent dans le petit programme WebGL du script (section « 1. »). Les zones
   viennent de `assets/img/scene-mask.webp` (rouge = eau, vert = brume, bleu = plantes et arbres qui se balancent)
   et de `assets/img/scene-grass.webp` (blanc = prairies où passe le vent).
@@ -176,6 +203,68 @@ son Client secret dans Netlify (Project configuration › Access & security › 
 - Le chat : il ronronne et des petits cœurs s'envolent. C'est le seul élément sans pop-up.
 - Avec le réglage « réduire les animations » du système, la parallaxe et les mouvements sont coupés ;
   seuls les changements d'expression restent.
+
+## L'heure et la météo de Paris
+- Le décor suit la vraie position du soleil à Paris, calculée dans la page (aucun service nécessaire). Le jour, ton
+  illustration reste exactement telle que tu l'as dessinée. À l'aube et au coucher, les couleurs sont franches et
+  saturées (violet en haut, rose, pêche et orangé à l'horizon). L'heure bleue est violette et saturée, et la nuit garde
+  exactement ses couleurs, sans s'assombrir davantage : étoiles, et une lune blanche avec un halo (un croissant ou une
+  lune pleine selon sa vraie phase, avec son reflet sur l'eau). Le ciel et les nuages restent lisses quand ils
+  s'assombrissent. La nuit, les nuages sont opaques (les étoiles ne passent plus au travers) et prennent une teinte
+  lavande, comme éclairés par la lune. Les passages se font en douceur et changent avec les saisons.
+- Le soleil (le jour, plus bas et orangé à l'aube et au coucher) ou la lune (la nuit) est toujours visible, même par
+  temps couvert, sous la pluie ou l'orage. Clic (ou Entrée) dessus : le décor passe en fondu à l'ambiance suivante
+  (aube, jour, vent, pluie, neige, coucher, heure bleue, nuit, nuit nuageuse, pluie de nuit, orage) ; après le tour
+  complet, il revient à l'heure et à la météo réelles de Paris. Au chargement, c'est toujours la réalité. Le reflet de
+  la lune sur l'eau s'élargit en approchant et se défait en petits traits (perspective), sur ordinateur et téléphone.
+- Écran plus haut que l'illustration (16:10, 4:3) : le ciel et l'eau se prolongent en haut et en bas, rendus en
+  direct comme le reste du décor (pluie et lumière comprises), au lieu d'une bande de couleur unie.
+- Retirés : le brouillard (il s'affiche en ciel couvert) et la neige de nuit (une nuit de neige s'affiche en nuit
+  nuageuse ; la neige de jour reste).
+- Rien n'est ajouté ni déplacé parmi les éléments cliquables, et rien n'est écrit sur l'accueil. La nuit, ils restent
+  nets et lisibles, sous une légère lumière de lune. Les fenêtres de la maison s'allument avec un halo chaud, l'écran
+  de la caméra et l'ordinateur éclairent doucement, les fleurs du décor brillent en rose et violet, et des lucioles
+  dorées flottent dans la scène (pas quand il pleut ou neige).
+- Détourage : la nuit, les éléments sont plus lumineux que le décor. Aucun morceau de sol ne reste donc dans un
+  détourage (ombre sous le kakémono, herbe entre les pieds du chevalet, sol à côté de la maison) : ce sol fait partie du
+  décor, repris de ton dessin d'origine, et prend la même lumière que le reste. Sous le bord de chaque élément, le décor
+  reprend la couleur du fond juste à côté, pour qu'aucun liseré clair n'apparaisse. Il reste un calque `-skirt` sur
+  téléphone (le chevalet) ; il s'efface quand il neige.
+- Bords des éléments : dans chaque pixel du bord, la part de fond qui venait du dessin d'origine est retirée (le pixel
+  garde la couleur de l'objet et devient un peu transparent). Les nuages du ciel et la petite colline devant eux sont
+  redécoupés à partir de ton dessin (contours doux, sans liseré) ; le bord droit du kakémono est une ligne nette ; les
+  pieds du chevalet, le coin de l'ordinateur et le trou des créoles sont repris ; la bouteille a une ligne d'eau nette. Plus de liseré jaune ou clair autour du chevalet, du chat,
+  des livres ou de toi la nuit. Les trous de tes créoles laissent voir le décor, le capot de l'ordinateur a retrouvé son
+  liseré blanc, et les contours de ton bras, des nuages-coussins et des nuages du ciel sont lissés (ordinateur et
+  téléphone).
+- Intégration : à partir du coucher et la nuit, une ombre douce se pose sous le kakémono, la maison, le nénuphar et la
+  bouteille (calques `.cshadow`), et le bas de ces éléments s'assombrit un peu (calques `.ao`). La bouteille est en
+  verre transparent : on voit l'eau à travers, et sa base se fond dans l'eau. Le jour, rien ne change.
+- La météo vient d'Open-Meteo (gratuit, sans clé). Le navigateur du visiteur la demande au chargement puis toutes les
+  15 minutes, et la garde 20 minutes. Nuages (nuages en plus), pluie (gouttes et ronds sur l'eau),
+  neige (flocons ; le sol, les sapins et la colline derrière la maison se couvrent de neige ; le toit, la cheminée et
+  le perron de la maison, et des coussins de neige arrondis sur le haut du kakémono, du chevalet, de la caméra, de
+  l'écran, des livres (la neige suit la couverture quand elle s'ouvre), des icônes et du bouchon de la bouteille ;
+  rien sur les sushis ni la pomme. Les calques de neige s'appellent `snow2-…`), brouillard, orage (un éclair de temps en temps, jamais en mouvement réduit), vent (la végétation bouge
+  plus ou moins). Si le service ne répond pas, le décor suit seulement l'heure.
+- Licence : les données d'Open-Meteo sont sous licence CC BY 4.0, qui demande de les citer. Le crédit est une petite
+  ligne sous tes coordonnées, dans la fenêtre About. L'offre gratuite est réservée à un usage non commercial (par
+  exemple un site personnel sans publicité ni abonnement) ; si ton site devient un outil commercial, regarde leurs
+  offres payantes.
+- **Aperçu** : ajoute à l'adresse `?heure=21:30`, `?date=2026-06-21`, `?meteo=pluie` (soleil, eclaircies, couvert,
+  bruine, pluie, averse, forte-pluie, neige, forte-neige, orage, grele, vent) ou `?vent=40`, et
+  combine-les avec `&` : `https://claudiatessier.pro/?heure=14:00&meteo=pluie`. Ou une ambiance du cycle :
+  `?etat=aube` (aube, jour, vent, pluie-jour, neige-jour, coucher, heure-bleue, nuit, nuit-nuages, pluie-nuit, orage).
+- Réglages (dans `index.html`, section 13 du script) : les couleurs de chaque moment (`DAY` pour le plein jour, `EVE`
+  pour le soir et `MORN` pour le matin, rangés par hauteur du soleil en degrés : `tint` pour la lumière de lune,
+  `ff` pour les lucioles, `fl` pour les fleurs, `co` pour l'opacité des nuages, `cb` / `cs` / `cp` / `ch` pour leur
+  luminosité, saturation, sépia et teinte, `ao` pour les ombres sous les éléments) et l'effet de chaque météo
+  (fonction `compute`). Le cycle du soleil et de la lune est la liste `STATES` (hauteur du soleil, temps, vent).
+- La nuit, la brume claire que le dessin laissait autour des objets s'efface (masque dans le bleu de
+  `scene-grass.webp`), pour qu'aucun halo pâle n'entoure le kakémono ou les autres objets.
+  La position de la lune est le réglage `moon` de chaque scène (section 1).
+- Images : chaque adresse d'image dans `index.html` porte une petite empreinte (`?v=…`). Quand une image change, son
+  empreinte change aussi et les navigateurs la rechargent au lieu de garder l'ancienne en mémoire.
 
 ## Accueil sur téléphone
 - Dès que l'écran est plus haut que large (rapport inférieur à 4/5 : téléphones, tablettes tenues droites,
@@ -230,17 +319,23 @@ son Client secret dans Netlify (Project configuration › Access & security › 
   (marges, colonne de gauche fixe, colonne de droite qui défile), mesures prises sur tes maquettes. Trois vues :
   **Dossier** (les dossiers, 4 par ligne), **Projet** (les vignettes, 2 par ligne), **Fiche projet**.
 - Les pastilles : rose = fermer, jaune = revenir en arrière (dossier ← fiche, rubrique ← dossier), vert = agrandir
-  la fenêtre. La touche Échap, un clic à côté de la fenêtre et le logo ferment aussi. Le bouton « précédent »
+  la fenêtre. À côté, le chemin d'accès (Accueil › Print › Brochure › Google Summit) : chaque étape se clique,
+  « Accueil » ferme la fenêtre ; sur téléphone, il commence à la rubrique et le dernier titre se coupe s'il est long. La touche Échap, un clic à côté de la fenêtre et le logo ferment aussi. Le bouton « précédent »
   du navigateur fonctionne.
 - Chaque vue a sa propre adresse, à partager : `#3d`, `#3d--stand-design`, `#3d--stand-design--google-summit`,
   `#about`, `#cv` (fabriquées à partir des titres, sans accents).
 - Marges : `--padDots` place les pastilles près du bord, comme une fenêtre iOS ; `--padL` est la marge du contenu,
   la même à gauche, à droite et entre les colonnes (`--padR` suit `--padL`).
 - Fiche projet : client, catégorie et année sont calés en bas de la colonne de gauche, au-dessus du logo,
-  comme sur la fiche de référence ; si le texte est long, la colonne de gauche défile d'abord.
+  comme sur la fiche de référence ; si le texte est long, la colonne de gauche défile d'abord. Proportions de la
+  fiche 6G : colonne de texte plus large (`--col` de `.view-fiche`), images sur environ 54 % de l'écran.
+- Images d'une fiche : toujours entières, jamais recadrées (largeur de la colonne, hauteur libre). Deux images
+  côte à côte gardent chacune leurs proportions : elles ont la même hauteur et se partagent la largeur. Un clic
+  (ou Entrée) ouvre l'image en grand au centre de l'écran ; flèches ou glisser du doigt pour la suivante, Échap,
+  clic ou croix pour fermer.
 - Dossier : verre irisé ; au survol il s'entrouvre et les vignettes de ses projets en sortent comme des pages.
 - Défilement : les blocs montent en douceur à leur arrivée, flottent légèrement comme sur l'eau pendant qu'on
-  défile, les images glissent un peu dans leur cadre, et le logo prend de l'élan. La molette au-dessus de la
+  défile, et le logo prend de l'élan. La molette au-dessus de la
   colonne de gauche fait défiler la colonne de droite. La barre de défilement fine se tire à la souris.
 - Logo en bas à gauche : le même verre 3D que dans l'en-tête ; il tourne tout le temps, plus vite au survol,
   et se remplit de tes couleurs au survol.
