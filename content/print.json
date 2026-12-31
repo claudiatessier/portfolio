@@ -102,9 +102,9 @@
         {
           "titre": "Google Summit",
           "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
-          "client": "Google",
+          "client": "SLACK",
           "annee": "2026",
-          "couverture": "/uploads/exemple-paysage.webp",
+          "couverture": "/uploads/Slack.webp",
           "contenu": [
             {
               "type": "image",
