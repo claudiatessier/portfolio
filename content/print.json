@@ -4,6 +4,26 @@
   "description": "Une sélection de réalisations dédiées au design graphique imprimé : édition, affiches, supports de communication.",
   "dossiers": [
     {
+      "titre": "Badges",
+      "description": "Sélection de créations graphiques de badges événementiels, pensés pour allier identité visuelle et impact graphique.",
+      "projets": [
+        {
+          "titre": "You Tube",
+          "texte": "Projet de création de badges événementiels pour YouTube Festival. Une direction artistique colorée et moderne, mêlant effets holographiques, finitions métalliques et identité visuelle YouTube pour créer des supports distinctifs et impactants.",
+          "client": "You Tube",
+          "annee": "2025",
+          "couverture": "/uploads/mignature you tube.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/Badges Festival YouTube en diagonale.webp",
+              "legende": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
       "titre": "Brochure",
       "description": "Sélection de créations graphiques de brochures et d’encarts, conçus pour valoriser les contenus et renforcer l’identité visuelle des supports de communication.",
       "projets": [
@@ -34,6 +54,40 @@
               "legende": "",
               "gauche": "/uploads/bf9fd3231822715.6890b9a05ff6c.webp",
               "droite": "/uploads/c1a843231822715.6890b9a06056e.webp"
+            }
+          ]
+        },
+        {
+          "titre": "Dîner de rentrée",
+          "texte": "Projet de création d’un leaflet pour le dîner de rentrée Google Cloud, présentant les différents menus proposés (viande, poisson et vegan), ainsi que les informations relatives aux allergènes. Une direction artistique épurée aux couleurs de Google Cloud.",
+          "client": "Google Cloud",
+          "annee": "2026",
+          "couverture": "/uploads/Leaflet.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/Google Cloud Diner Janvier 2027 - Leaflet_page-0001.webp",
+              "legende": ""
+            },
+            {
+              "type": "image",
+              "image": "/uploads/Google Cloud Diner Janvier 2027 - Leaflet_page-0002.webp",
+              "legende": ""
+            },
+            {
+              "type": "image",
+              "image": "/uploads/Google Cloud Diner Janvier 2027 - Leaflet_page-0003.webp",
+              "legende": ""
+            },
+            {
+              "type": "image",
+              "image": "/uploads/Google Cloud Diner Janvier 2027 - Leaflet_page-0004.webp",
+              "legende": ""
+            },
+            {
+              "type": "image",
+              "image": "/uploads/Google Cloud Diner Janvier 2027 - Leaflet_page-0005.webp",
+              "legende": ""
             }
           ]
         }
@@ -123,46 +177,6 @@
       ]
     },
     {
-      "titre": "Ticket",
-      "description": "Sélection de créations graphiques de tickets, imaginés pour allier identité visuelle, esthétique et fonctionnalité.",
-      "projets": [
-        {
-          "titre": "SF x Edenred",
-          "texte": "Projet de conception graphique de tickets pour la collaboration Salesforce x Edenred. Une création mêlant identité visuelle, hiérarchie de l’information et codes graphiques des deux marques, pour un support à la fois fonctionnel, identifiable et soigné.",
-          "client": "Salesforce x Edenred",
-          "annee": "2024",
-          "couverture": "/uploads/edenNEW.webp",
-          "contenu": [
-            {
-              "type": "image",
-              "image": "/uploads/edenNEW.webp",
-              "legende": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "titre": "Badges",
-      "description": "Sélection de créations graphiques de badges événementiels, pensés pour allier identité visuelle et impact graphique.",
-      "projets": [
-        {
-          "titre": "You Tube",
-          "texte": "Projet de création de badges événementiels pour YouTube Festival. Une direction artistique colorée et moderne, mêlant effets holographiques, finitions métalliques et identité visuelle YouTube pour créer des supports distinctifs et impactants.",
-          "client": "You Tube",
-          "annee": "2025",
-          "couverture": "/uploads/mignature you tube.webp",
-          "contenu": [
-            {
-              "type": "image",
-              "image": "/uploads/Badges Festival YouTube en diagonale.webp",
-              "legende": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
       "titre": "Packaging",
       "description": "Projet de création de packaging personnalisé, alliant identité visuelle, simplicité graphique et cohérence de marque.",
       "projets": [
@@ -176,6 +190,26 @@
             {
               "type": "image",
               "image": "/uploads/gemini cafe.webp",
+              "legende": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Ticket",
+      "description": "Sélection de créations graphiques de tickets, imaginés pour allier identité visuelle, esthétique et fonctionnalité.",
+      "projets": [
+        {
+          "titre": "SF x Edenred",
+          "texte": "Projet de conception graphique de tickets pour la collaboration Salesforce x Edenred. Une création mêlant identité visuelle, hiérarchie de l’information et codes graphiques des deux marques, pour un support à la fois fonctionnel, identifiable et soigné.",
+          "client": "Salesforce x Edenred",
+          "annee": "2024",
+          "couverture": "/uploads/edenNEW.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/edenNEW.webp",
               "legende": ""
             }
           ]
