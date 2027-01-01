@@ -100,6 +100,25 @@
               "legende": ""
             }
           ]
+        },
+        {
+          "titre": "Palmer Comedy Show",
+          "texte": "",
+          "client": "Paul-Louis",
+          "annee": "2025",
+          "couverture": "/uploads/Affiche rétro du tour de stand-up.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/Affiche rétro du tour de stand-up.webp",
+              "legende": ""
+            },
+            {
+              "type": "image",
+              "image": "/uploads/Affiche Stand-Up Palmwest Tour 2025.webp",
+              "legende": ""
+            }
+          ]
         }
       ]
     },
