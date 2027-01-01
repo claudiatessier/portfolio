@@ -48,22 +48,16 @@
           "texte": "Projet de création de couverture pour Shadow of Souls – Tome 1 : Maudits, de Noelya.\nUne proposition de direction artistique visant à retranscrire l'univers sombre et fantastique du roman à travers une identité visuelle immersive, mystérieuse et captivante.",
           "client": "Noelya",
           "annee": "2026",
-          "couverture": "/uploads/Mockup de Shadow of Souls T1.webp",
+          "couverture": "/uploads/Plan de travail 1.webp",
           "contenu": [
             {
               "type": "image",
-              "image": "/uploads/Mockup de Shadow of Souls T1.webp",
+              "image": "/uploads/Plan de travail 1.webp",
               "legende": ""
             },
             {
-              "type": "duo",
-              "legende": "",
-              "gauche": "/uploads/MARQUE PAGE 5x15 RECTO CMJN.webp",
-              "droite": "/uploads/MARQUE PAGE 5x15 VERSO CMJN.webp"
-            },
-            {
               "type": "image",
-              "image": "/uploads/SHADOW OF SOULS COUV.webp",
+              "image": "/uploads/Plan de travail 2.webp",
               "legende": ""
             }
           ]
