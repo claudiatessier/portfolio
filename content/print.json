@@ -141,6 +141,26 @@
           ]
         }
       ]
+    },
+    {
+      "titre": "Badges",
+      "description": "Sélection de créations graphiques de badges événementiels, pensés pour allier identité visuelle et impact graphique.",
+      "projets": [
+        {
+          "titre": "You Tube",
+          "texte": "Projet de création de badges événementiels pour YouTube Festival. Une direction artistique colorée et moderne, mêlant effets holographiques, finitions métalliques et identité visuelle YouTube pour créer des supports distinctifs et impactants.",
+          "client": "You Tube",
+          "annee": "2025",
+          "couverture": "/uploads/mignature you tube.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/Badges Festival YouTube en diagonale.webp",
+              "legende": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
