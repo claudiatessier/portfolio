@@ -161,6 +161,26 @@
           ]
         }
       ]
+    },
+    {
+      "titre": "Packaging",
+      "description": "Projet de création de packaging personnalisé, alliant identité visuelle, simplicité graphique et cohérence de marque.",
+      "projets": [
+        {
+          "titre": "Gemini Café",
+          "texte": "Projet de création graphique d’un gobelet personnalisé pour Gemini Café, intégrant l’identité visuelle de Gemini et Google Cloud.",
+          "client": "Google Cloud",
+          "annee": "2025",
+          "couverture": "/uploads/gemini cafe.webp",
+          "contenu": [
+            {
+              "type": "image",
+              "image": "/uploads/gemini cafe.webp",
+              "legende": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
