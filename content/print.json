@@ -97,18 +97,18 @@
     },
     {
       "titre": "Flyer",
-      "description": "Création graphique d’un flyer et d’un badge événementiel pour le Slack City Tour Paris, en cohérence avec l’identité visuelle de Slack.",
+      "description": "Sélection de créations graphiques de flyers, conçus pour différents événements, campagnes et supports de communication.",
       "projets": [
         {
-          "titre": "Slack City Tour Paris",
-          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+          "titre": "Slack City Tour",
+          "texte": "Création graphique d’un flyer et d’un badge événementiel pour le Slack City Tour Paris, en cohérence avec l’identité visuelle de Slack.",
           "client": "SLACK",
           "annee": "2026",
-          "couverture": "/uploads/Slack.webp",
+          "couverture": "/uploads/Slack-1.webp",
           "contenu": [
             {
               "type": "image",
-              "image": "/uploads/Slack.webp",
+              "image": "/uploads/Slack-1.webp",
               "legende": ""
             }
           ]
