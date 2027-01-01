@@ -64,25 +64,14 @@
         },
         {
           "titre": "Sheishin Kai",
-          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
-          "client": "Google",
+          "texte": "Projet de création de couverture pour Seishin Kai – L’homme du chemin, de Edwyn.P.\nUne proposition de direction artistique visant à retranscrire l'univers sombre et mystérieux du roman à travers une esthétique japonaise nocturne, mêlant forêt mystique, intrigues de clans et personnages énigmatiques. Une identité visuelle immersive aux accents fantastiques et cinématographiques.",
+          "client": "Edwyn.P",
           "annee": "2026",
-          "couverture": "/uploads/exemple-paysage.webp",
+          "couverture": "/uploads/Mockup nocturne de Seishin Kai.webp",
           "contenu": [
             {
               "type": "image",
-              "image": "/uploads/exemple-paysage.webp",
-              "legende": ""
-            },
-            {
-              "type": "duo",
-              "legende": "",
-              "gauche": "/uploads/exemple-portrait-1.webp",
-              "droite": "/uploads/exemple-portrait-2.webp"
-            },
-            {
-              "type": "image",
-              "image": "/uploads/exemple-paysage.webp",
+              "image": "/uploads/Mockup nocturne de Seishin Kai.webp",
               "legende": ""
             }
           ]
