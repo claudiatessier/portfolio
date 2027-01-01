@@ -127,26 +127,15 @@
       "description": "Sélection de créations graphiques de tickets, imaginés pour allier identité visuelle, esthétique et fonctionnalité.",
       "projets": [
         {
-          "titre": "Google Summit",
-          "texte": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
-          "client": "Google",
-          "annee": "2026",
-          "couverture": "/uploads/exemple-paysage.webp",
+          "titre": "Salesforce x Edenred",
+          "texte": "Projet de conception graphique de tickets pour la collaboration Salesforce x Edenred. Une création mêlant identité visuelle, hiérarchie de l’information et codes graphiques des deux marques, pour un support à la fois fonctionnel, identifiable et soigné.",
+          "client": "Salesforce x Edenred",
+          "annee": "2024",
+          "couverture": "/uploads/eden.webp",
           "contenu": [
             {
               "type": "image",
-              "image": "/uploads/exemple-paysage.webp",
-              "legende": ""
-            },
-            {
-              "type": "duo",
-              "legende": "",
-              "gauche": "/uploads/exemple-portrait-1.webp",
-              "droite": "/uploads/exemple-portrait-2.webp"
-            },
-            {
-              "type": "image",
-              "image": "/uploads/exemple-paysage.webp",
+              "image": "/uploads/eden.webp",
               "legende": ""
             }
           ]
