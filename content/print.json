@@ -131,11 +131,11 @@
           "texte": "Projet de conception graphique de tickets pour la collaboration Salesforce x Edenred. Une création mêlant identité visuelle, hiérarchie de l’information et codes graphiques des deux marques, pour un support à la fois fonctionnel, identifiable et soigné.",
           "client": "Salesforce x Edenred",
           "annee": "2024",
-          "couverture": "/uploads/eden.webp",
+          "couverture": "/uploads/edenNEW.webp",
           "contenu": [
             {
               "type": "image",
-              "image": "/uploads/eden.webp",
+              "image": "/uploads/edenNEW.webp",
               "legende": ""
             }
           ]
