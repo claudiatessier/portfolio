@@ -5,7 +5,7 @@
   "dossiers": [
     {
       "titre": "Brochure",
-      "description": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+      "description": "Sélection de créations graphiques de brochures et d’encarts, conçus pour valoriser les contenus et renforcer l’identité visuelle des supports de communication.",
       "projets": [
         {
           "titre": "BNP",
@@ -79,8 +79,8 @@
       ]
     },
     {
-      "titre": "Flyer",
-      "description": "Sélection de créations graphiques de flyers, conçus pour différents événements, campagnes et supports de communication.",
+      "titre": "Poster & Flyer",
+      "description": "Sélection de créations graphiques de flyers, affcihes et posters, conçus pour différents événements, campagnes et supports de communication.",
       "projets": [
         {
           "titre": "Slack City Tour",
@@ -99,8 +99,8 @@
       ]
     },
     {
-      "titre": "Poster",
-      "description": "Un espace dédié à la conception, à l’aménagement et à la scénographie, regroupant les projets, recherches créatives, plans et explorations autour du design d’espace.",
+      "titre": "Ticket",
+      "description": "Sélection de créations graphiques de tickets, imaginés pour allier identité visuelle, esthétique et fonctionnalité.",
       "projets": [
         {
           "titre": "Google Summit",
