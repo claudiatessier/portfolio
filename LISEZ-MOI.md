@@ -237,6 +237,23 @@ son Client secret dans Netlify (Project configuration › Access & security › 
   des livres ou de toi la nuit. Les trous de tes créoles laissent voir le décor, le capot de l'ordinateur a retrouvé son
   liseré blanc, et les contours de ton bras, des nuages-coussins et des nuages du ciel sont lissés (ordinateur et
   téléphone).
+- Détourages repris d'après tes PNG (round 42) : la maison (ordinateur et téléphone) a le socle et le bas des murs de
+  ton PNG `STAND_3D` (bord net, plus de sol déchiré ni de liseré vert) ; les pieds du trépied de la caméra sont droits
+  et nets ; le chevalet a retrouvé l'espace vide entre son pied arrière et la tablette (comme dans `ILLUSTRATION`) ;
+  le crayon, la règle et le pinceau sont ceux de ton PNG, aux couleurs du décor (`tools.webp`, 2x) ; les livres, le
+  kakémono, l'écran, les cœurs, la pomme et les étincelles ont des bords propres ; les petits points parasites sont
+  partis. La neige posée sur les éléments suit ces nouveaux contours, et le halo de survol de la maison sur téléphone
+  ne couvre plus les sapins voisins.
+- Nuages du ciel : ce sont maintenant les nuages peints de ton dessin pour téléphone (doux, crème et pêche), détourés
+  en douceur depuis sa version 4x (`mobile/src_x4.png`) : le grand nuage de gauche (`cloudLM`, complété à gauche avec
+  son propre bout, retourné), le nuage rond de droite (`cloudR`) et le petit nuage plat, à côté de chacun. Sur téléphone,
+  les nuages des temps couverts (`cloud-m`, `cloud-s`) sont les mêmes nuages, retournés. Ils sont un peu plus nets que
+  l'écran ne le demande : aucun pixel visible. La nuit ils passent au lavande, au coucher à la pêche, comme le reste.
+  Le grand nuage de droite est descendu de 32 unités (`layout.json`, `cloudR`) : il passe sous le menu (le mot
+  « About » reste lisible) et derrière la colline.
+- Colline derrière la maison : son contour suit exactement ton tracé (`tracé montagne`). Le calque `hillfront` couvre
+  toute la colline, donc les nuages passent toujours derrière elle, sans trou ni morsure ; le décor suit le même
+  contour, et les deux traits clairs sur son flanc droit sont effacés.
 - Intégration : à partir du coucher et la nuit, une ombre douce se pose sous le kakémono, la maison, le nénuphar et la
   bouteille (calques `.cshadow`), et le bas de ces éléments s'assombrit un peu (calques `.ao`). La bouteille est en
   verre transparent : on voit l'eau à travers, et sa base se fond dans l'eau. Le jour, rien ne change.
@@ -382,3 +399,97 @@ son Client secret dans Netlify (Project configuration › Access & security › 
   vignettes des projets passent à deux par ligne dès qu'il y a la place.
 - Avec « réduire les animations », les contenus apparaissent sans mouvement et le logo reste immobile.
 - Pendant qu'une fenêtre est ouverte, le décor se fige derrière le flou (moins de calcul pour l'ordinateur).
+
+## Tour 43 (janvier 2027)
+- **Anglais par défaut, français sur demande** : le bouton `EN · FR` de l'en-tête (et de la barre des fenêtres) change
+  la langue ; le choix est gardé en mémoire. Un lien peut forcer la langue : `?lang=fr`.
+  - Les textes du site (menu, boutons, messages) sont traduits dans `i18n` (fichier `i18n/i18n.js` du dossier de travail).
+  - Tes textes du back end restent écrits en français, sans formulaire de plus : leur version anglaise est dans
+    `i18n/en.json` (traduite avec soin pour tout ce qui existe aujourd'hui). Ce que tu ajoutes ensuite et qui n'y est
+    pas encore est traduit automatiquement à l'affichage (la traduction intégrée de Chrome si elle est disponible,
+    sinon le service gratuit MyMemory), puis gardé dans le navigateur du visiteur. Si la traduction automatique ne
+    répond pas, le texte s'affiche en français. Pour une traduction soignée des nouveautés, il suffit de me le
+    demander : je mets `i18n/en.json` à jour.
+- **Gras et italique dans les textes** : dans le back end, les textes de présentation (rubrique, dossier, projet,
+  About, ligne sous le titre du CV) ont maintenant les boutons B et I. Entrée = nouveau paragraphe,
+  Maj + Entrée = retour à la ligne.
+- **Couleur des dossiers** : chaque dossier a sa couleur (champ « Couleur du dossier » du back end : rose, bleu,
+  jaune, menthe, lavande, pêche, vert ou corail ; vide = une couleur donnée automatiquement, dans l'ordre). Le
+  dossier en verre et son onglet prennent cette couleur.
+- **Voir tous les projets** : sous le texte d'une rubrique, le bouton ouvre tous ses projets sur une seule page
+  (`#print--all`) ; chaque projet porte l'étiquette de son dossier, à sa couleur, et les pastilles du haut filtrent
+  par dossier.
+- **Accueil des fenêtres** : le premier pas du chemin d'accès (« Home » / « Accueil », une petite maison sur
+  téléphone) ouvre une page qui réunit tout le menu (`#home`) : Print, Web, 3D, Illustration, Vidéo, About, CV et
+  Contact, avec le nombre de dossiers et de projets. La croix rouge et le logo ramènent toujours au décor.
+- **Fiches projet** : dans la colonne de gauche, seul le contenu défile ; le logo reste à sa place en bas à gauche
+  (le texte s'efface en douceur avant de passer dessous).
+- **Reflet de la lune** (d'après ta référence) : un chemin de lumière doré qui part de l'horizon sous la lune, avec
+  les fines rides de l'eau, et des éclats clairs et irréguliers qui scintillent autour, plus serrés près du chemin.
+  Sur ordinateur et sur téléphone.
+- **Téléphone** : la lune et le soleil se posent sous l'en-tête (logo, langue, son, menu), avec de l'air, même
+  quand le haut de la scène est rogné par un écran court : ils sont faciles à toucher.
+
+## Tour 44 (janvier 2027)
+- **Caméra, chevalet** : redessinés à partir de tes PNG détourés (plus nets). Le trépied a maintenant ses trois
+  pieds entiers, qui passent derrière l'écran ; le pied arrière du chevalet sort proprement de derrière la toile.
+  Leurs couleurs suivent celles du décor, et la neige est reposée sur leurs nouveaux bords.
+- **Maison (icône 3D)** : elle vient maintenant avec ses sapins, ses buissons et son chemin de pierres, comme sur
+  ton détourage. Au survol, tout se soulève et s'illumine ensemble ; survoler un sapin ou une pierre allume aussi la
+  maison. Au repos, rien ne change : ces éléments gardent la lumière du décor (jour, coucher, nuit, neige). Ils ont
+  été retirés de l'image de fond (`scene-bg.webp`, `m/m-scene-4.webp`) et posés dans `house-veg.webp` (et
+  `m/m3-house-veg.webp` pour le téléphone, avec un halo de survol redessiné).
+- **Petits nuages** : leur base est arrondie (bouts ronds, dessous doux), comme les grands nuages de devant.
+- **Reflet de la lune** : il a maintenant la couleur de la lune, blanc violet (il n'est plus doré).
+- **Page About = ton bureau d'ordinateur** (dans l'esprit de ton digital planner) : ton décor flouté en fond
+  d'écran, des widgets, et un dock en bas avec les icônes des rubriques. Tout vient du back end (About et réglages
+  du site), il n'y a rien de nouveau à remplir :
+  - « À propos de moi » : ton visage, la ville, le titre, ta bio (gras / italique) et les boutons CV et Contact ;
+  - ta photo : l'illustration de l'About (elle cligne des yeux et sourit, le chat aussi), avec une bulle « Coucou ! » ;
+  - l'heure à Paris et le ciel affiché sur l'accueil (ensoleillé, coucher de soleil, nuit étoilée…, avec la
+    température quand elle est connue) ;
+  - « En écoute » : la musique du site (le titre vient du nom du fichier envoyé, « Artiste - Titre.mp3 »), avec un
+    bouton lecture / pause relié à l'interrupteur du son ;
+  - « Ce que je fais » : tes compétences en liste de tâches cochées (on peut s'amuser à les cocher) ;
+  - ton chat : on le caresse, il ronronne et envoie des cœurs ;
+  - « Favoris » (tes liens), « Mes logiciels », « Langues » (le niveau entre parenthèses devient une jauge :
+    maternelle, C2, B1…), « Ce que j'aime » (tes centres d'intérêt en autocollants) et « Me joindre ».
+  Sur téléphone, les widgets se suivent comme sur un écran d'accueil, et le dock reste en bas.
+
+## Tour 45 (janvier 2027)
+- **Écran de chargement** : tant que la scène se charge, la page montre ton image floutée avec ton logo en verre
+  qui tourne au centre (comme sur l'accueil et dans les fenêtres), puis s'efface en fondu. Plus de page sombre à
+  moitié chargée. L'image floutée est intégrée à la page elle-même (elle s'affiche tout de suite).
+- **Maison (icône 3D)** : au survol, seuls la maison, ses sapins et ses buissons s'illuminent ; les pierres du
+  chemin font de nouveau partie du décor (elles ne s'allument plus et ne sont plus cliquables).
+- **Page About** : le dock du bas est retiré, et chaque widget est devenu un objet de ton bureau :
+  - « À Paris » : une horloge à aiguilles dans le ciel de l'accueil, qui change avec lui (soleil, coucher de
+    soleil, nuit étoilée, pluie, neige, orage), avec l'heure, la date et la météo ;
+  - « Ce que je fais » : un nuancier, une pastille de couleur par compétence (« CT 01 », « CT 02 »…) ;
+  - « Favoris » : des dossiers posés sur le bureau (un par lien) ;
+  - « Mes logiciels » : le widget est plus grand, toutes les icônes tiennent, quel que soit leur nombre ;
+  - « Langues » : une discussion où chaque langue dit bonjour (Bonjour !, ¡Hola!, Hello!…), son niveau à côté ;
+  - « Ce que j'aime » : des autocollants avec leur petit dessin, sur le capot de ton ordi (logo tête de chat) ;
+  - « Me joindre » : une carte postale, ton visage en timbre et le cachet de ta ville ;
+  - la musique du site : un autocollant « En écoute » posé sur ta photo (lecture / pause).
+  Tout vient toujours du back end : rien de nouveau à remplir. Un centre d'intérêt que je ne connais pas reçoit une
+  étincelle ✨, une langue inconnue un 👋.
+- **Accueil des fenêtres (Home)** : à gauche, tes raccourcis About (ta tête entière, menton compris), CV et
+  Contact ; à droite, chaque rubrique est une grande carte de sa couleur : son objet 3D, et jusqu'à trois de ses
+  projets en éventail (ils s'écartent au survol).
+- **Tous les projets** : le bouton devient « Voir tous les dossiers » (il ramène aux dossiers de la rubrique), les
+  filtres sont retirés, et l'étiquette du dossier sur chaque vignette est noire, texte blanc.
+
+## Tour 45, suite (janvier 2027)
+- **Bras** : le contour de l'épaule et du haut du bras (le tatouage tulipe) est lissé, sans liseré clair ni
+  pixels, sur ordinateur et sur téléphone (`girl.webp`, `m/m4-girl.webp`).
+- **Dossiers** : ils sont tous du même verre translucide, on devine leurs projets au travers. La couleur par
+  dossier n'existe plus : le champ « Couleur du dossier » a été retiré du back end.
+- **Eau sur téléphone** : le reflet de la lune (et celui du soleil) n'a plus de carrés en damier.
+- **Accueil (Home)** : une sixième carte, « Tout », mène à tous les projets de toutes les rubriques (adresse
+  `#all`). Sur ses vignettes, l'étiquette donne la rubrique (Print, Web, 3D…) et non plus le sous-dossier.
+- **Page About, plus de relief et d'icônes** : chaque widget a son icône d'application (horloge, palette,
+  logiciels, bulles, cœur, avion en papier, patte de chat), chaque compétence du nuancier a son petit dessin, les
+  widgets sont en verre légèrement teinté et, au survol, se soulèvent et s'inclinent vers la souris avec un reflet.
+  Un papillon est posé sur ta photo, quelqu'un « écrit » dans la discussion des langues, l'horloge a un cadran en
+  relief, et les dossiers des favoris sont eux aussi en verre translucide.
